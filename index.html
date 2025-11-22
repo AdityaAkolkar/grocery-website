@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 Grocery Manager</h1>
+    <p>Track groceries, shops and pricing in one place</p>
+</header>
+
+<!-- CATEGORY CARD EXAMPLE -->
+<div class="category">
+    <h2>Vegetables</h2>
+
+    <div class="shop-info">
+        <p><strong>Shop Name:</strong> Fresh Farm Store</p>
+        <p><strong>Contact Person:</strong> Ramesh</p>
+        <p><strong>Contact Number:</strong> 📞 9876543210</p>
+        <p><strong>Address:</strong> Mandai Market, Pune</p>
+        <p><a href="https://maps.app.goo.gl/" target="_blank">📍 View Location</a></p>
+    </div>
+
+    <table>
+        <tr><th>Item</th><th>Price (₹)</th></tr>
+        <tr><td>Tomato</td><td>30/kg</td></tr>
+        <tr><td>Potato</td><td>28/kg</td></tr>
+        <tr><td>Onion</td><td>32/kg</td></tr>
+        <tr><td>Carrot</td><td>55/kg</td></tr>
+    </table>
+</div>
+
+<!-- CATEGORY 2 -->
+<div class="category">
+    <h2>Dairy</h2>
+
+    <div class="shop-info">
+        <p><strong>Shop Name:</strong> Milky Hub</p>
+        <p><strong>Contact Person:</strong> Suresh</p>
+        <p><strong>Contact Number:</strong> 📞 9123456789</p>
+        <p><strong>Address:</strong> Camp Market, Pune</p>
+        <p><a href="https://maps.app.goo.gl/" target="_blank">📍 View Location</a></p>
+    </div>
+
+    <table>
+        <tr><th>Item</th><th>Price (₹)</th></tr>
+        <tr><td>Milk</td><td>60/Litre</td></tr>
+        <tr><td>Curd</td><td>45/500g</td></tr>
+        <tr><td>Paneer</td><td>340/kg</td></tr>
+    </table>
+</div>
+
+<!-- CATEGORY 3 -->
+<div class="category">
+    <h2>Snacks & Bakery</h2>
+
+    <div class="shop-info">
+        <p><strong>Shop Name:</strong> Baker’s Delight</p>
+        <p><strong>Contact Person:</strong> Mahesh</p>
+        <p><strong>Contact Number:</strong> 📞 7654321098</p>
+        <p><strong>Address:</strong> FC Road, Pune</p>
+        <p><a href="https://maps.app.goo.gl/" target="_blank">📍 View Location</a></p>
+    </div>
+
+    <table>
+        <tr><th>Item</th><th>Price (₹)</th></tr>
+        <tr><td>Bread</td><td>40</td></tr>
+        <tr><td>Idli Batter</td><td>65/kg</td></tr>
+    </table>
+</div>
+
+<!-- CATEGORY 4 -->
+<div class="category">
+    <h2>Dalan</h2>
+
+    <table>
+        <tr><th>Item</th><th>Shops</th></tr>
+        <tr>
+            <td>Wheat</td>
+            <td>
+                <button class="shop-btn" onclick="toggleShop('shop1')">Shop 1 ⬇</button>
+                <button class="shop-btn" onclick="toggleShop('shop2')">Shop 2 ⬇</button>
+            </td>
+        </tr>
+    </table>
+
+    <!-- SHOP 1 DETAILS -->
+    <div id="shop1" class="shop-expand" style="display:block;">
+        <h3>Shop 1 Details</h3>
+        <p><strong>Shop Name:</strong> Shradha Flour Mill</p>
+        <p><strong>Contact Person:</strong> Vijay</p>
+        <p><strong>Contact Number:</strong> 📞 9175424959</p>
+        <p><strong>Address:</strong> Aple Ghar Society, Tulaja Bhawani Nagar, Kharadi, Pune, Maharashtra 411014</p>
+
+        <h4>Available Options</h4>
+        <table>
+            <tr><th>Name</th><th>Image</th><th>Price (₹)</th></tr>
+
+            <!-- ITEM 1 -->
+            <tr>
+                <td class="item-name">Sihori by Pariwar</td>
+                <td><img src="Sihori_by_Pariwar.jpg" alt="Wheat3" class="item-img"></td>
+                <td>
+                    <a class="wp-link"
+                       data-phone="9175424959"
+                       data-item="Sihori by Pariwar">
+                        59/kg (48 + 8 + 3) 💬 WhatsApp
+                    </a>
+                </td>
+            </tr>
+
+            <!-- ITEM 2 -->
+            <tr>
+                <td class="item-name">Sharbati by Armania</td>
+                <td><img src="Sharbati_by_Armania.jpg" alt="Wheat4" class="item-img"></td>
+                <td>
+                    <a class="wp-link"
+                       data-phone="9175424959"
+                       data-item="Sharbati by Armania">
+                        57/kg (46 + 8 + 3) 💬 WhatsApp
+                    </a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SHOP 2 DETAILS -->
+    <div id="shop2" class="shop-expand">
+        <h3>Shop 2 Details</h3>
+        <p><strong>Shop Name:</strong> Shree Dalan Market</p>
+        <p><strong>Contact Person:</strong> Vijay</p>
+        <p><strong>Contact Number:</strong> 📞 9822334455</p>
+        <p><strong>Address:</strong> Market Yard, Pune</p>
+
+        <h4>Available Options</h4>
+        <table>
+            <tr><th>Name</th><th>Image</th><th>Price (₹)</th></tr>
+
+            <!-- ITEM 1 -->
+            <tr>
+                <td class="item-name">Wheat Premium</td>
+                <td><img src="image1.jpg" alt="Wheat1" class="item-img"></td>
+                <td>
+                    <a class="wp-link"
+                       data-phone="9822334455"
+                       data-item="Wheat Premium">
+                        35/kg 💬 WhatsApp
+                    </a>
+                </td>
+            </tr>
+
+            <!-- ITEM 2 -->
+            <tr>
+                <td class="item-name">Wheat Lokwan</td>
+                <td><img src="image2.jpg" alt="Wheat2" class="item-img"></td>
+                <td>
+                    <a class="wp-link"
+                       data-phone="9822334455"
+                       data-item="Wheat Lokwan">
+                        40/kg 💬 WhatsApp
+                    </a>
+                </td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+<footer>
+    <p>🛍 Grocery Planner | Made for Personal Use</p>
+</footer>
+
+<script>
+function toggleShop(id) {
+    document.getElementById("shop1").style.display = "none";
+    document.getElementById("shop2").style.display = "none";
+    document.getElementById(id).style.display = "block";
+}
+
+// WhatsApp link generator
+document.querySelectorAll(".wp-link").forEach(link => {
+    link.addEventListener("click", function () {
+        let number = this.getAttribute("data-phone");
+        let item = this.getAttribute("data-item");
+        let message = encodeURIComponent(`10 Kg ${item} Pith Pathava`);
+        let waUrl = `https://wa.me/${number}?text=${message}`;
+        window.open(waUrl, "_blank");
+    })
+});
+</script>
+
+
+</body>
+</html>

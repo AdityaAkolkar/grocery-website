@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8e8;
+    margin: 0;
+}
+
+header {
+    background: #ff9f1c;
+    padding: 18px;
+    text-align: center;
+    color: white;
+}
+
+.category {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.12);
+}
+
+.category h2 {
+    color: #ff7f00;
+    margin-bottom: 8px;
+}
+
+.shop-info p {
+    margin: 3px 0;
+    font-size: 16px;
+}
+
+.shop-info a {
+    color: #0047ab;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    margin-top: 12px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ffcc80;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #ffd699;
+}
+
+tr:nth-child(even) {
+    background: #fff2d6;
+}
+
+footer {
+    background: #ff9f1c;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.shop-btn {
+    margin: 4px;
+    padding: 6px 12px;
+    background: #ffb347;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.shop-expand {
+    display: none;
+    margin-top: 15px;
+    background: #fff3db;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.item-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 6px;
+}
+
+td a {
+    background: #25d366;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
